@@ -59,7 +59,3 @@ An optional browser smoke test is included in test_app.py. To run it: `python3 -
 ## Limitations
 This is a single-user portfolio prototype, not a production ERP. Data is stored per browser and can be lost when browser storage is cleared; it is not synchronized between devices. No authentication, server database, access controls or concurrent-user handling. The offline assistant is rule-based, not an LLM. Gemini needs a valid user-provided API key and network access; no live API call was made during development validation. Restock suggestions are heuristics, not demand forecasts. No purchases are placed automatically.
 
-## Interview explanation (Korean)
-AI 코딩 도구를 활용해 사내 재고 관리 웹 애플리케이션의 프로토타입을 구현했습니다. 상품 등록·수정·삭제, 입출고 이력, 재고 부족 알림, CSV 내보내기 기능을 제공합니다. 또한 현재 재고 데이터를 기반으로 재입고 대상과 재고 가치를 확인할 수 있습니다. Gemini API를 연결하면 자연어 질의와 상품 이미지 기반의 상품 정보 추천 기능을 사용할 수 있습니다. 실제 재고 변경은 사용자 확인을 거치도록 설계했습니다. 현재는 브라우저 저장소를 사용하는 데모이며, 향후 데이터베이스와 사용자 인증 기능을 추가할 수 있습니다.
-
-**Development disclosure:** The implementation and documentation were generated with AI assistance. Review, run, and understand the source before presenting this project.
